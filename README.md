@@ -1,4 +1,4 @@
-## Hi there 👋
+## 您好，我是luan👋
 
 <!--
 **luan1599/luan1599** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+- 刚来到GitHub还是挺激动
+- 我将在这里开始我的学习
+- 欢迎查看我的仓库
